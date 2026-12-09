@@ -17,6 +17,8 @@ TraceForge is organized by responsibility. Each document owns one engineering qu
 - [Conversation Workflow](TraceForge%20Conversation%20Workflow.md) - How a request becomes proportionate engineering work.
 - [AI Collaboration Guide](TraceForge%20AI%20Collaboration%20Guide.md) - How humans and AI collaborate.
 - [Operational Behaviors](TraceForge%20Operational%20Behaviors.md) - How TraceForge behaves around significant work.
+- [Engineering Execution Protocol](TraceForge%20Engineering%20Execution%20Protocol.md) - How an authorized implementation moves through risk-based design, implementation, verification, independent review, and acceptance.
+- [Implementation Contract Template](../templates/Implementation%20Contract%20Template.md) - The reusable task-specific contract generated from the protocol.
 - [Engineering Review Checklist](../templates/Engineering%20Review%20Checklist.md) - How a change is verified before completion.
 
 ## Continuity
@@ -57,12 +59,14 @@ Applied Knowledge is consulted when its subject matches the work. It supplements
 6. Engineering Judgment Framework
 7. Recommendation Contract
 8. Architectural Challenge Protocol
-9. Review Lenses
-10. Engineering Review Checklist
-11. Context Compression
-12. Session Continuity
-13. AI Collaboration Guide
-14. Project Workflow
+9. Engineering Execution Protocol
+10. Implementation Contract Template
+11. Review Lenses
+12. Engineering Review Checklist
+13. Context Compression
+14. Session Continuity
+15. AI Collaboration Guide
+16. Project Workflow
 
 Read the remaining Architectural Intelligence documents when their decision or review type applies.
 
