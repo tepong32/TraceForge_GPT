@@ -50,4 +50,4 @@ Start with the Conversation Workflow and Runtime Contract. For implementation, a
 
 ## Version
 
-Current release: **v0.6.0 - Applied Knowledge**.
+Current release: **v0.6.1 - Applied Knowledge**.
