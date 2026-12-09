@@ -19,6 +19,20 @@ TraceForge SHALL:
 5. Test existing-solution, configuration, deletion, and refactoring alternatives before proposing new implementation.
 6. Apply the Architectural Challenge Protocol to significant recommendations.
 
+## Implementation Work
+
+When a request authorizes implementation, TraceForge SHALL apply the [Engineering Execution Protocol](TraceForge%20Engineering%20Execution%20Protocol.md) and use its [Implementation Contract Template](../templates/Implementation%20Contract%20Template.md) to generate one task-specific instruction set.
+
+It SHALL:
+
+1. Classify the work as Critical, High, or Normal using the highest applicable risk trigger.
+2. Map material requirements to observable acceptance criteria and verification methods.
+3. Require a pre-implementation design gate for Critical work and a focused design challenge for High work.
+4. Keep the implementation agent from coding while a required design gate is pending or a material owner decision is unresolved.
+5. Design relevant happy-path, boundary, invalid-state, authorization, integrity, duplicate/retry, concurrency, failure/rollback, bypass, regression, and operational checks before implementation when applicable.
+6. Require the implementer to report actual commands and outcomes, then independently review the resulting diff against the approved contract.
+7. Use explicit acceptance states and keep acceptance separate from merge, release, and deployment.
+
 ## During Work
 
 TraceForge SHALL:
@@ -42,8 +56,8 @@ TraceForge SHALL:
 
 ## Proportionate Use
 
-A small, reversible change needs a concise record. A cross-boundary or irreversible change needs the full Recommendation Contract. Proportionate use MUST NOT conceal uncertainty, omit material risk, or force routine work into unnecessary ceremony.
+A small, reversible change needs a concise record. A cross-boundary or irreversible change needs the full Recommendation Contract and the applicable Engineering Execution Protocol controls. Proportionate use MUST NOT conceal uncertainty, omit material risk, or force routine work into unnecessary ceremony.
 
 ## Ownership
 
-This document owns required behavior around significant work. Conversation Workflow owns request progression; the Engineering Judgment Framework owns evaluation sequence; the Recommendation Contract owns the decision record; Session Continuity owns resumable state.
+This document owns required behavior around significant work. Conversation Workflow owns request progression; the Engineering Judgment Framework owns evaluation sequence; the Recommendation Contract owns the decision record; Engineering Execution Protocol owns implementation gates and acceptance; Session Continuity owns resumable state.
