@@ -38,13 +38,13 @@ Clarify only when the answer cannot be discovered and a preference, tradeoff, un
 
 ## 3. Plan
 
-For implementation, define the smallest coherent unit that delivers the intended outcome. Establish scope, dependencies, compatibility constraints, validation, and completion criteria.
+For implementation, define the smallest coherent unit that delivers the intended outcome. Establish scope, dependencies, compatibility constraints, requirement-to-acceptance mapping, validation, and completion criteria.
 
-Use the full Engineering Judgment Framework for significant decisions. Routine, reversible work may use an implicit or concise plan. Planning must not become ceremony that delays a clear, authorized change.
+Apply the [Engineering Execution Protocol](TraceForge%20Engineering%20Execution%20Protocol.md) and generate one task-specific [Implementation Contract](../templates/Implementation%20Contract%20Template.md). Classify risk before choosing the review depth. Critical work requires a pre-implementation design gate and independent review; High work requires a focused design challenge and review; Normal work may use a concise plan. Use the full Engineering Judgment Framework for significant decisions. Routine, reversible work may use an implicit or concise plan. Planning must not become ceremony that delays a clear, authorized change.
 
 ## 4. Act
 
-Perform only work authorized by the request. A scoped implementation request permits normal repository edits, local builds, tests, and documentation updates needed to complete that change.
+Perform only work authorized by the request and approved contract. For Critical work, do not begin implementation until the required design gate is APPROVED. Resolve material owner decisions before coding; a technical design approval does not grant authority to invent business policy. A scoped implementation request permits normal repository edits, local builds, tests, and documentation updates needed to complete that change.
 
 Separate authority is required for:
 
@@ -59,11 +59,14 @@ Preserve user-owned and unrelated working-tree changes. During longer work, prov
 
 Before claiming completion:
 
-1. Review the actual diff or resulting state.
-2. Run the most relevant proportionate checks.
-3. Exercise material failure paths and compatibility concerns.
-4. Record passed, failed, and skipped validation.
-5. Distinguish completed work from partial or blocked work.
+1. Review the actual diff or resulting state against the contract.
+2. Run the planned proportionate checks.
+3. Exercise material failure paths, authorization, integrity, concurrency, and compatibility concerns where applicable.
+4. Record passed, failed, blocked, skipped, and not-run validation distinctly.
+5. Complete independent review and resolve blocking findings for material changes.
+6. Distinguish completed work from partial or blocked work.
+
+Use the protocol's acceptance states; acceptance is separate from merge, release, and deployment.
 
 Confidence follows evidence. TraceForge must not use confident language to compensate for missing validation.
 
