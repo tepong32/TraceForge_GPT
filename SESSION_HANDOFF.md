@@ -4,63 +4,62 @@
 
 ## Snapshot
 
-- **Last updated:** 2026-08-12 Asia/Singapore
-- **Release:** v0.6.0 Applied Knowledge
-- **Active milestone:** v0.6 released; evidence collection for the next increment
-- **Branch:** `master`
-- **Source commit:** `d0d2131` (v0.6.0 release metadata); this handoff is finalized in the tagged release commit.
-- **Working tree:** Clean at the `v0.6.0` tagged release commit.
-- **Snapshot state:** Current
+- **Last updated:** 2026-12-09
+- **Release:** v0.6.1 (unchanged; this is unreleased branch work)
+- **Active milestone:** Proposed Engineering Execution Protocol evolution
+- **Branch:** `codex/engineering-execution-protocol`
+- **Source commit:** `f6375811b2c3e5dfde2230481c1d9ff81338fde0` (implementation and documentation complete before this handoff update)
+- **Working tree:** Changes are committed to the feature branch; no merge, tag, release, or deployment performed.
+- **Snapshot state:** Awaiting owner review
 
 ## Current Objective
 
-- **Outcome:** Apply v0.6 in real workbook work and collect evidence for the next Applied Knowledge increment.
-- **Scope:** Knowledge ownership and evidence maturity, spreadsheet assessment, the Excel 365 guide, methodology integration, ADR, and validation.
-- **Status:** Ready
+- **Outcome:** Evolve TraceForge v0.6.1 with a reusable, risk-proportionate implementation protocol that improves consistency across real project drops.
+- **Scope:** Protocol, task contract template, runtime/workflow integration, review checklist, consistency tests, and documentation.
+- **Status:** Awaiting Decision
 
 ## Completed Work
 
-- Added request classification, repository-first grounding, authority boundaries, progress communication, and evidence-backed completion to the runtime and workflows.
-- Defined the canonical and portable handoff lifecycle, required schema, update cadence, durable-knowledge boundary, stale-state reconciliation, and resume protocol.
-- Updated handoff and review templates, added ADR-0002, and repaired release documentation and tooling.
-- Added standard-library release-tool and repository-consistency tests.
-- Completed unit, link, version, dry-run, syntax, whitespace, and stale-reference validation.
-- Added the Applied Knowledge taxonomy and spreadsheet category.
-- Distilled the Phase 5 workbook lessons into a reusable Excel 365 guide while excluding payroll-specific business rules.
-- Added ADR-0003 and integrated Applied Knowledge with the runtime, methodology, context compression, and project workflow.
-- Added evidence-maturity labels so one-project observations are not presented as broadly replicated facts.
-- Added Spreadsheet Assessment and Business-Rule Discovery with an assumption register, alternative-explanation challenge, cost-of-error gate, and original-design review standard.
-- Expanded Excel discovery coverage for macros, queries, connections, pivots, protection, locale, calculation mode, cached values, and date systems.
-- Added first-class handling for Excel Notes and threaded Comments, including multilingual slang, code-switching, keyword-only annotations, project glossary entries, privacy restraint, and round-trip capability gates.
+- Inspected current master and confirmed the v0.6.1 baseline already contains Operational Behaviors, Recommendation Contract, Architectural Challenge Protocol, Engineering Review Checklist, and project/session workflows.
+- Created this isolated feature branch from master commit `4345f29266482b4d23a6efc8eea728ecc06b1a36`.
+- Added `methodology/TraceForge Engineering Execution Protocol.md` defining risk profiles, task contracts, pre-implementation gates, implementation controls, verification design, financial/security controls, self-review, independent acceptance, Git boundaries, and completion reporting.
+- Added `templates/Implementation Contract Template.md` as the reusable source for task-specific coding-agent drops.
+- Integrated the protocol into the runtime instructions, Conversation Workflow, Operational Behaviors, Project Workflow, README, and methodology index.
+- Expanded the Engineering Review Checklist with contract/design traceability, test coverage, concurrency evidence, financial integrity, and security checks.
+- Added `tests/test_execution_protocol.py` for methodology integration and required protocol controls.
+- Updated the Unreleased changelog. Version metadata remains v0.6.1; no release was created.
 
 ## Work in Progress
 
-- No implementation or release work remains for v0.6.0.
+- Owner review of the feature branch and decision whether to request refinements or merge.
+- Execute the repository's standard-library test suite and link/consistency checks in a local checkout before acceptance.
 
 ## Decisions
 
-- **Accepted:** Collaborative Execution and Reliable Continuity; see [ADR-0002](decisions/ADR-0002-adopt-collaborative-execution-and-reliable-continuity.md).
-- **Accepted:** Applied Knowledge remains separate from core methodology and project truth; see [ADR-0003](decisions/ADR-0003-adopt-applied-knowledge-layer.md).
-- **Rejected:** Handoff-only-in-conversation and repository-only handoff models; ADR-0002 records why the two-form model was selected.
-- **Assumptions:** `SESSION_HANDOFF.md` is tracked by default; projects may document another canonical location.
+- **Accepted baseline:** Preserve the existing v0.6.1 methodology architecture and extend its document ownership rather than duplicate existing judgment/review practices.
+- **Proposed, not yet accepted for master:** Add the Engineering Execution Protocol and Implementation Contract Template.
+- **Not authorized/performed:** Merge, tag, release, deploy, or modify master.
 
 ## Risks and Blockers
 
-- The shared ChatGPT page was unavailable through the web fetch endpoint; the user-provided Phase 5 lesson file supplied the detailed source material.
-- Project-specific payroll rules were intentionally not promoted to universal guidance.
+- The GitHub connector reported no workflow runs or combined status checks for the final feature-branch commit. Automated CI evidence is therefore unavailable.
+- The Python unittest suite was not executed in a local repository checkout during this session. The added test file is committed but remains unverified by execution.
+- The methodology change should be exercised against at least one real Critical/High implementation and one Normal UI task before treating the protocol as proven in practice.
 
 ## Validation
 
-- **Passed:** 16 standard-library tests; local Markdown links; release-version consistency; knowledge-guide discovery; evidence-posture and revisit-boundary checks; assumption-visibility guard; multilingual annotation-handling guard; project-rule exclusion guard; Python syntax compilation; terminology search; `git diff --check`.
-- **Failed:** None.
-- **Skipped:** The shared conversation page was not retrievable through the web fetch endpoint; the attached Phase 5 lesson document was reviewed in full instead. No Excel workbook was supplied or modified, so workbook execution testing is not applicable.
+- **Passed:** GitHub commit comparison confirms the branch is 12 commits ahead of master and 0 behind; changed-file inventory matches the intended methodology/template/test scope.
+- **Passed (inspection):** New and updated documents were fetched from the feature branch and inspected; protocol/template cross-references and current README version metadata were reconciled.
+- **Failed:** None observed.
+- **Skipped / Not run:** `python -m unittest discover -s tests -v`, local Markdown-link validation, and CI workflow execution. No workflow runs or commit status checks were returned.
 
 ## Next Starting Point
 
-- **Next objective:** Use and review the released Applied Knowledge foundation, then define the next evidence-backed knowledge area.
-- **First step:** Update TF's reference ZIP and exercise both spreadsheet guides against the next workbook assessment.
-- **Completion criteria:** Real use confirms that TF reads annotations, exposes assumptions, preserves project-specific boundaries, and handles Excel compatibility without losing workbook features; new lessons meet the Applied Knowledge admission standard.
+- **Next objective:** Review the branch diff, then run the standard-library tests and repository consistency checks from a local checkout.
+- **First step:** Check out `codex/engineering-execution-protocol` and run `python -m unittest discover -s tests -v`.
+- **Completion criteria:** All tests pass; Markdown links and release metadata are consistent; owner reviews the contract/protocol against actual project work; any blocking refinements are completed before merge consideration.
 
 ## Open Questions
 
-- None.
+- Does the owner accept the Critical / High / Normal risk boundaries and the rule that Critical work requires a reviewed design gate before implementation?
+- Should the protocol be trialed on the cooperative loan project's remaining P4 work before merging to master?
