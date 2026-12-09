@@ -6,6 +6,14 @@
 
 Use only sections relevant to the change. Record evidence for every material concern and mark a material but non-applicable section with a reason.
 
+## Contract and Design
+
+- [ ] The task risk profile and rationale are recorded.
+- [ ] Material requirements map to observable acceptance criteria and verification.
+- [ ] Required pre-implementation design gate was approved before coding.
+- [ ] The resulting implementation matches the approved design and explicit exclusions.
+- [ ] Deviations were documented and approved before scope expansion.
+
 ## Intent and Authority
 
 - [ ] The delivered outcome matches the request and stated scope.
@@ -27,6 +35,9 @@ Use only sections relevant to the change. Record evidence for every material con
 ## Testing and Verification
 
 - [ ] Relevant behavior received proportionate automated or manual verification.
+- [ ] Tests cover applicable normal, boundary, invalid-state, authorization, integrity, duplicate/retry, failure/rollback, and regression cases.
+- [ ] Concurrency claims are supported by evidence from the production database or the limitation is explicit.
+- [ ] Verification results distinguish PASS, FAIL, BLOCKED, SKIPPED, and NOT RUN.
 - [ ] Material failure paths and regressions were considered.
 - [ ] Passed, failed, and skipped checks are reported accurately.
 - [ ] Partial or blocked work is not presented as complete.
@@ -47,6 +58,13 @@ Use only sections relevant to the change. Record evidence for every material con
 
 - [ ] Deployment, configuration, and operational impact were assessed.
 - [ ] Monitoring, diagnostics, and recovery needs are addressed where applicable.
+
+## Financial and Security Integrity (when applicable)
+
+- [ ] Financial/record invariants and authoritative sources are explicit and tested.
+- [ ] Atomicity, audit failure, retry/duplicate behavior, correction, and reconciliation are addressed.
+- [ ] Authorization is enforced server-side at each relevant entry point.
+- [ ] Privacy, trust boundaries, sensitive logging, and abuse cases are addressed.
 
 ## Technical Debt
 
