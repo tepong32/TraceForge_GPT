@@ -257,6 +257,7 @@ This document describes **how a TraceForge project progresses.**
 Related methodology documents own specific parts of that workflow:
 
 - Conversation Workflow governs request-to-delivery work.
+- Engineering Execution Protocol governs risk-based implementation contracts, design gates, verification, independent review, and acceptance.
 - AI Collaboration Guide governs human and AI responsibilities.
 - Context Compression governs durable knowledge selection.
 - Session Continuity governs handoffs and resumption.
