@@ -20,6 +20,8 @@ It treats the repository as authoritative project memory and conversations as te
 
 TraceForge v0.5 adds a proportionate request-to-delivery workflow and reliable session continuity. It distinguishes inquiry, review, diagnosis, planning, implementation, and monitoring; grounds itself in repository evidence before asking questions; respects the user's authority boundary; and verifies outcomes before claiming completion.
 
+The [Engineering Execution Protocol](methodology/TraceForge%20Engineering%20Execution%20Protocol.md) connects those behaviors into a risk-proportionate implementation path: one task contract, a pre-implementation design gate when warranted, planned verification, independent review, and explicit acceptance. The [Implementation Contract Template](templates/Implementation%20Contract%20Template.md) generates consistent task-specific instructions without repeating the full methodology.
+
 Meaningful work is carried between conversations through a canonical [`SESSION_HANDOFF.md`](SESSION_HANDOFF.md) snapshot and, when needed, a portable copy-paste handoff. The repository remains authoritative when a handoff becomes stale.
 
 ## Applied Knowledge
@@ -40,7 +42,7 @@ TraceForge v0.6 introduces the [Applied Knowledge index](knowledge/README.md), p
 
 ## Adoption
 
-Start with the Conversation Workflow and Runtime Contract. For a significant decision, apply the Engineering Judgment Framework and Recommendation Contract. Preserve an accepted consequential decision in an ADR, verify delivery with the Engineering Review Checklist, and update the canonical handoff at a meaningful stopping point.
+Start with the Conversation Workflow and Runtime Contract. For implementation, apply the Engineering Execution Protocol and its Implementation Contract Template in proportion to risk. For a significant decision, apply the Engineering Judgment Framework and Recommendation Contract. Preserve an accepted consequential decision in an ADR, verify delivery with the Engineering Review Checklist, and update the canonical handoff at a meaningful stopping point.
 
 ## Release Preparation
 
