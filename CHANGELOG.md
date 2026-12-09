@@ -4,6 +4,12 @@
 
 ### Added
 
+- Engineering Execution Protocol connecting request-to-delivery work through risk-based task contracts, pre-implementation design gates, planned verification, independent review, and explicit acceptance.
+- Reusable Implementation Contract Template to generate complete, task-specific instructions without duplicating the methodology in every implementation drop.
+
+### Changed
+
+- Runtime instructions, Conversation Workflow, Operational Behaviors, methodology index, and Engineering Review Checklist now enforce the protocol proportionately while preserving existing document ownership.
 - Repository-first source-of-truth and deployment-integrity rules: trace deployments to known commits, verify the running result rather than trusting deployment status, reconcile emergency hotfixes back into version control, and keep maintenance knowledge portable.
 
 **Answers the question:**
